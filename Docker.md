@@ -94,7 +94,6 @@ Docker rm (rm staat voor remove) verwijdert een container naar keuze. Hiervoor m
 
 `docker rm <container>`
 
-
 ## Dockerfile
 
 ## Docker Compose
