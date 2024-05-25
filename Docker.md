@@ -3,7 +3,7 @@
 * ## Inleiding tot Docker
 **Docker** is een **open source platform / computerprogramma** dat men gebruikt voor het ontwikkelen, verzenden en uitvoeren van applicaties die gebruik maken van **container-technologie**. 
 Met Docker kunnen ontwikkelaars eenvoudig applicaties bouwen, verpakken, verzenden en uitvoeren als lichtgewicht, draagbare, onafhankelijke containers, die vrijwel overal kunnen worden uitgevoerd.
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.zadara.com%2Fsolutions%2Fuse-case%2Fcontainers%2F&psig=AOvVaw3gYVRm6_tvRQHXM67BVNmf&ust=1716731491649000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOjggqr5qIYDFQAAAAAdAAAAABAd)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADocker_logo.png&psig=AOvVaw1G3klOc94ofZkfxlUY-mf9&ust=1716731853967000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCICmgNf6qIYDFQAAAAAdAAAAABAO)
 
 * ## Voordelen van Docker
 
