@@ -49,6 +49,7 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 * ## Basiscommando's
 
+
 * ## Dockerfile
 
 * ## Docker Compose
