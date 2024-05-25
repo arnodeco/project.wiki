@@ -25,6 +25,27 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 * ## Installatie-instructies
 
+### Docker installeren op Windows
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pentagram.com%2Fwork%2Fwindows%2Fstory&psig=AOvVaw0d8Lbxp1hRtXR-hIe60cDi&ust=1716733101937000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCPjSxKj_qIYDFQAAAAAdAAAAABAE)
+1. Ga naar de Docker website voor Windows (https://docs.docker.com/docker-for-windows/install/) en download de Docker Desktop installer voor Windows.
+
+2. Voer de Docker Desktop installer.exe uit door hierop te dubbelklikken.
+
+3. In deze installer kan je er voor kiezen om WSL 2 te gebruiken in plaats van de Hyper-V optie indien gewenst.
+
+4. Voer de verdere instructies van het installatie-programma uit om de installatie te voltooien.
+
+5. Eens de installatie succesvol is, kan je het installatie-programma sluiten.
+
+### Docker installeren op Mac
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.flaticon.com%2Ffree-icon%2Fmac-os-logo_2235&psig=AOvVaw3ARrCClVSPjml6cZd-WqLD&ust=1716733125745000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCIDLhrT_qIYDFQAAAAAdAAAAABAE)
+1. Ga naar de Docker website voor Mac (https://docs.docker.com/desktop/install/mac-install/) en download de Docker Desktop installer voor Mac.
+
+2. Dubbelklik op de Docker.dmg bestand om hem te openen.
+
+3. Sleep het Docker bestand naar het Applicaties mapje.
+
+4. Ga naar het Applicaties mapje en dubbelklik op de Docker.app om deze te openen.
 
 * ## Basiscommando's
 
