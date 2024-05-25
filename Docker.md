@@ -1,29 +1,29 @@
 # Docker
 
-* ## Inleiding tot Docker
+## Inleiding tot Docker
 **Docker** is een **open source platform / computerprogramma** dat men gebruikt voor het ontwikkelen, verzenden en uitvoeren van applicaties die gebruik maken van **container-technologie**. 
 Met Docker kunnen ontwikkelaars eenvoudig applicaties bouwen, verpakken, verzenden en uitvoeren als lichtgewicht, draagbare, onafhankelijke containers, die vrijwel overal kunnen worden uitgevoerd.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg)
 
-* ## Voordelen van Docker
+## Voordelen van Docker
 
-### - Consistentie en portabiliteit:
+### * Consistentie en portabiliteit:
 De inkapseling van applicaties en hun afhankelijkheid binnen Docker-containers zorgt voor consistente prestaties in verschillende omgevingen. Dit vorkomt het vaak voorkomende probleem dat software perfect functioneert op één machine, maar problemen ondervindt bij de overdracht naar andere ontwikkel-, test- of productieomgevingen.
 
-### - Isolatie en veiligheid:
+### * Isolatie en veiligheid:
 Docker zorgt voor isolatie en veiligheid door de implementatie van applicatie-isolatie. Elke container opereert binnen zijn eigen specifieke omgeving, waardoor de potentiële gevolgen van eventuele problemen binnen één enkele container, tot een minimum worden beperkt. Bovendien kunnen containers werken met aangepaste beveiligingsconfiguraties, waardoor de algemene systeembeveiliging word versterkt.
 
-### - Efficiëntie en snelheid:
+### * Efficiëntie en snelheid:
 De inzet van containers biedt zowel efficiëntie als snelheid voordelen. Door de hostkernel te delen en licht van gewicht te zijn, hebben containers minder bronnen nodig in vergelijking met traditionele virtuele machines (VM's). Als gevolg hiervan kan een groter aantal containers op dezelfde hardware worden uitgevoerd, wat dan weer zorgt voor snellere opstarttijden.
 
-### - **CI/CD** (Continuous Integration/Continuous Deployment):
+### * **CI/CD** (Continuous Integration/Continuous Deployment):
 Docker kan goed integreren met CI/CD tools. Dit kan helpen bij het bouwen, testen en uitvoeren van applicaties. Hierdoor wordt het softwareleveringsproces versnelt en zijn frequente en betrouwbare releases mogelijk.
 
-### - Goede deelbaarheid:
+### * Goede deelbaarheid:
 De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere containerregisters stimuleert samenwerking en vergemakkelijkt het hergebruik van bestaande images. Dit helpt bij het samenwerken binnen en tussen teams, waardoor afbeeldingen eenvoudig kunnen worden aangepast en hergebruikt.
 
-* ## Installatie-instructies
+## Installatie-instructies
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg)
 ### Docker installeren op Windows
@@ -47,10 +47,10 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 4. Ga naar het Applicaties mapje en dubbelklik op de Docker.app om deze te openen.
 
-* ## Basiscommando's
+## Basiscommando's
 
 
-* ## Dockerfile
+## Dockerfile
 
-* ## Docker Compose
+## Docker Compose
 
