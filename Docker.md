@@ -48,6 +48,51 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 4. Ga naar het Applicaties mapje en dubbelklik op de Docker.app om deze te openen.
 
 ## Basiscommando's
+* ### Docker run
+
+Wordt gebruikt om een nieuwe container aan te maken en te starten gebaseerd op een zelfgekozen Docker-image.
+
+`docker run <image>`
+
+***
+
+* ### Docker build
+
+Met deze commando kan je Docker images bouwen vanuit een Dockerfile adhv een context. Deze context is een directory van bestanden.
+
+`docker build <image>`
+
+***
+
+* ### Docker ps
+
+Met dit commando kan je alle containers die op dat moment actief zijn weergeven in een lijst.
+
+`docker ps`
+
+***
+
+* ### Docker images
+
+Dit commando geeft een lijst van de beschikbare Docker-images op het huidige Docker-systeem.
+
+`docker images`
+
+***
+
+* ### Docker stop
+
+Met Docker stop kan je een actieve container stopzetten. Hiervoor moet je de container die je wil stopzetten specifiëren.
+
+`docker stop <container>`
+
+***
+
+* ### Docker rm
+
+Docker rm (rm staat voor remove) verwijdert een container naar keuze. Hiervoor moet je eerst de container stopzetten met de 'docker stop' commando.
+
+`docker rm <container>`
 
 
 ## Dockerfile
