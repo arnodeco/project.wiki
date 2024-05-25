@@ -25,8 +25,8 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 * ## Installatie-instructies
 
-### Docker installeren op Windows
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_-_2012.svg)
+### Docker installeren op Windows
 1. Ga naar de Docker website voor Windows (https://docs.docker.com/docker-for-windows/install/) en download de Docker Desktop installer voor Windows.
 
 2. Voer de Docker Desktop installer.exe uit door hierop te dubbelklikken.
@@ -37,8 +37,8 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 5. Eens de installatie succesvol is, kan je het installatie-programma sluiten.
 
-### Docker installeren op Mac
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/195px-Apple_logo_black.svg.png)
+### Docker installeren op Mac
 1. Ga naar de Docker website voor Mac (https://docs.docker.com/desktop/install/mac-install/) en download de Docker Desktop installer voor Mac.
 
 2. Dubbelklik op de Docker.dmg bestand om hem te openen.
