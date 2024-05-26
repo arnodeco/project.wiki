@@ -117,20 +117,38 @@ Enkele bekende websites die gebouwd werden aan de hand van Drupal:
 ### 1. Directory aanmaken
 Allereest maken we een directory (folder) aan waarin we ons project zullen maken. Dit kan je doen door simpelweg een folder aan te maken met bijvoorbeeld de naam 'CMS-project' in de File Explorer (Windows) of de Finder (Mac). Je kan dit ook handmatig in de terminal/PowerShell doen door `mkdir CMS-project` uit te voeren.
 
-### 2. Drupal container aanmaken en starten
-Zorg er voor dat de Docker applicatie aan het draaien is op de achtergrond. Nu open je de aangemaakte 'CMS-project' directory in Visual Studio Code. Vervolgens ga je het volgende commando uitvoeren in de terminal binnen je 'CMS-project':   
+### 2. MySQL database en Drupal container aanmaken en starten
+Zorg er voor dat de Docker applicatie aan het draaien is op de achtergrond. Nu open je de aangemaakte 'CMS-project' directory in Visual Studio Code. Vervolgens ga je eerst het volgende commando uitvoeren in de terminal binnen je 'CMS-project' om de MySQL database aan te maken:   
 
 ```
-docker run --name drupal -p 8080:80 -d  arm64v8/drupal
+docker run -d --name mysqlDB -e MYSQL_ROOT_PASSWORD=voorbeeld mysql:latest
+```
+> [!NOTE]  
+> Voor de zekerheid kijk je in de Docker applicatie of de database succesvol werd aangemaakt.
+
+<br>
+
+Vervolgens ga je de Drupal container aanmaken en linken aan de MySQL database die we net hebben aangemaakt. Dit doe je door volgend commando in dezelfde terminal uit te voeren:
+
+```
+docker run -d --name drupal -p 8080:80 --link mysqlDB -e MYSQL_USERNAME=drupal -e MYSQL_PASSWORD=voorbeeld arm64v8/drupal
 ```
 > [!WARNING]  
 > Ik maak hier gebruik van 'arm64v8/drupal' om de juiste image te krijgen die ondersteund wordt door mijn MacBook M1. Indien je op Windows of een oudere Mac werkt, volstaat het om gewoon 'drupal' te gebruiken.
+
+<br>
+
+   **Screenshot terminal**
+   <img width="1123" alt="image" src="https://github.com/arnodeco/project/assets/161699545/bec0f2ee-d6be-4526-85f6-db50fc301437">
+
 
 ### 3. Navigeren naar het project in de webbrowser
 Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:8080](http://localhost:8080) om de Drupal-installatie verder te zetten.
 
 <br>
 
-<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
-<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
+<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
+<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
+<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/596445b2-fcc8-41f9-be70-f55d8d6cb482">
+
 
