@@ -105,6 +105,15 @@ Docker rm (rm staat voor remove) verwijdert een container naar keuze. Hiervoor m
 docker rm <container>
 ```
 ## Dockerfile
+Een Dockerfile is een tekstbestand dat commando's/instructies bevat die gebruikt worden om een Docker-image te kunnen bouwen. Het bevat eigenlijk stap voor stap de instructies van hoe de Docker-image moet worden opgebouwd. Verder vind je hier ook de basisimage, de vereiste software hiervoor, configuraties en de benodigde bestanden die eventueel nodig zijn. Met het gebruik van een Dockerfile kan je je applicatieomgeving zelf definiëren en builds creëren waardoor je je software makkelijk in verschillende omgevingen kan implementeren.
+
+![](https://lh5.googleusercontent.com/9p9MuzvetBV-bRxLg7VlJM1v6UbD5zf2wTYbzJ-Ts8ksglwnOLHgpATH_E-X7Mb_yWzEgWM56xO5kvO0ZvRi7McE_3OTNzAg4-lFyJckFn4X1eAkFPzpUgEyh52gHT-bJqhBAvAYFZ76vfWICJgyERSUTFM_XTmL20oKXJI7vzQYthxF8vmxzYHD1CXx1Q)
 
 ## Docker Compose
+Docker Compose is de tool die gebruikt wordt om multi-container Docker-applicvaties te bouwen, definiëren en uit te voeren. Het maakt gebruik van één YAML-configuratiebestand om eenvoudig de services te specifiëren die je applicatie nodig heeft. Deze YAML-bestand voer je met één enkele opdracht uit en het maakt het beheren van applicaties die uit meerdere containers bestaan eenvoudiger.  
 
+Het concept van Docker blijft hetzelfde bij Docker Compose, alleen kan je nu verschillende containers gaan combineren tot 1 stack. Deze stack bestaat dus uit verschillende containers die we **services** noemen. Elke service oftewel container staat in voor een specifieke taak binnen je applicatie. Denk bijvoorbeeld aan webservers, databases, etc. Je kan dus meerdere services definiëren die dan samen in een geheel je applicatie zullen vormen.
+
+Docker Compose vergemakkelijkt het aanmaken van applicaties door standaard een netwerk aan te maken voor je services, waardoor ze eenvoudig met elkaar kunnen gaan communiceren. Ook kan je zelf volumes gaan definiëren om data te gaan opslaan buiten je docker containers.
+
+![](https://media.licdn.com/dms/image/D4D12AQHyejiPAN-Paw/article-cover_image-shrink_720_1280/0/1707453517262?e=1722470400&v=beta&t=8gXxDuy2KgYtXnLGSQhYt2hhzJaiIi7f9J-x-RYH2J0)
