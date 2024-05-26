@@ -11,61 +11,137 @@ Er bestaan verschillende CMS platformen die op hun eigen manier functionaliteite
 Een CMS bestaat meestal uit verschillende componenten zoals een database, een back-end interface en een front-end weergave. In deze database worden alle content en bijbehorende metadata opgeslagen zoals onder andere de auteursinformatie en de publicatiedata. Het database systeem dat gebruikt wordt verschilt tussen de verschillende CMS. Meestal spreken we van MySQL, PostgreSQL of MongoDB.
 
 ## Enkele voorbeelden van bekende CMS
-* ###  **[WordPress](https://wordpress.com/nl/)**
+> * ###  **[WordPress](https://wordpress.com/nl/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/WordPress_logo.svg/540px-WordPress_logo.svg.png"/>
+>     </details>
+
+***
+
+> * ### **[Joomla!](https://www.joomla.org/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://docs.joomla.org/images/5/53/Vertical-logo-light-background-en.png"/>
+>     </details>
+
+***
+
+> * ### **[Drupal](https://www.drupal.org/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://www.drupal.org/files/Wordmark_blue_RGB.png"/>
+>     </details>
+
+***
+
+> * ### **[TYPO3](https://typo3.org/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Logo_TYPO3.svg/482px-Logo_TYPO3.svg.png?20130418144952"/>
+>     </details>
+
+***
+
+> * ### **[Webflow](https://webflow.com/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://scontent-bru2-1.xx.fbcdn.net/v/t39.30808-1/385306567_719382456899846_9163212455345370930_n.jpg?stp=dst-jpg_p200x200&_nc_cat=104&ccb=1-7&_nc_sid=5f2048&_nc_ohc=qJjjFhYCqoIQ7kNvgHybjVB&_nc_ht=scontent-bru2-1.xx&oh=00_AYCA-z28rnDUbCWcZS3jl7rHfi7p60X7Yoh2Ss3Mt8NDFA&oe=6659373D"/>
+>     </details>
+
+***
+
+> * ### **[Ghost](https://ghost.org/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+> <br>
+>     <IMG src="https://qph.cf2.quoracdn.net/main-qimg-96bed6aa81df84b4094092acd415b34a"/>
+>     </details>
+
+***
+
+> * ### **[Sitecore](https://www.sitecore.com/)**
+> <details>
+>     <summary>Klik voor logo</summary>
+>     <br>
+>     <IMG src="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/062013/sitecore_0.png?itok=ZMQgV0so"/>
+>     </details>
+
+***
+
+# CMS - Opdracht
+
+## Waarom Drupal?
+Voor deze opdracht heb ik gekozen om Drupal te gebruiken, omdat ik hier eerder al eens mee gewerkt heb.
+Drupal is een gebruiksvriendelijke en flexibele open-source CMS dat makkelijk gebruikt kan worden voor zowel simpele als complexe websites. Ik vind het een duidelijk systeem en het biedt meer als genoeg functionaliteiten om een mooi eindresultaat te behalen. 
+
+## Belangrijkste concepten van Drupal
+
+### Editors
+Drupal maakt gebruik van **WYSIWYG** (What You See Is What You Get) editors. Dit zijn editors die makkelijk te gebruiken zijn voor mensen die weinig of geen kennis hebben van programmeertalen. Drupal werkt al 10+ jaar samen met **CKEditor**. Dit is de standaard editor van Drupal, maar andere editors zoals **EpicEditor, FCKeditor, jWYSIWYG, markItUp, NicEdit,  TinyMCE,  Whizzywig** en **WYMeditor** worden ook ondersteund.
 
 <details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/WordPress_logo.svg/540px-WordPress_logo.svg.png"/>
+    <summary><strong>Drupal en CKEditor development tijdlijn</strong></summary>
+    <IMG src="https://cdn.buttercms.com/e2C1hsmQZWsimto1raoZ"/>
     </details>
 
 ***
 
-* ### **[Joomla!](https://www.joomla.org/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://docs.joomla.org/images/5/53/Vertical-logo-light-background-en.png"/>
-    </details>
+### Programmeertaal
+Drupal maakt gebruik van de programmeertaal **'PHP'** die bedoeld is om dynamische webpagina's op webservers te creëren.
 
 ***
 
-* ### **[Drupal](https://www.drupal.org/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://www.drupal.org/files/Wordmark_blue_RGB.png"/>
-    </details>
+### Populaire websites die Drupal gebruiken
+Enkele bekende websites die gebouwd werden aan de hand van Drupal:
+> * [Tesla](https://www.tesla.com/nl_be)
+> <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Tesla_logo.png/600px-Tesla_logo.png" height="100">
 
-***
+> * [University of Oxford](https://www.ox.ac.uk/)
+> <IMG src="https://i.pinimg.com/564x/1f/40/b1/1f40b127d6c0069d68d99774e0dcf5c1.jpg" height="100">
 
-* ### **[TYPO3](https://typo3.org/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Logo_TYPO3.svg/482px-Logo_TYPO3.svg.png?20130418144952"/>
-    </details>
+> * [NASA](https://www.nasa.gov/)
+> <IMG src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/110px-NASA_logo.svg.png" height="100">
 
-***
+> * [Nokia](https://www.nokia.com/)
+> <IMG src="https://1000logos.net/wp-content/uploads/2017/03/Nokia-Logo-500x281.png" height="100">
 
-* ### **[Webflow](https://webflow.com/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://scontent-bru2-1.xx.fbcdn.net/v/t39.30808-1/385306567_719382456899846_9163212455345370930_n.jpg?stp=dst-jpg_p200x200&_nc_cat=104&ccb=1-7&_nc_sid=5f2048&_nc_ohc=qJjjFhYCqoIQ7kNvgHybjVB&_nc_ht=scontent-bru2-1.xx&oh=00_AYCA-z28rnDUbCWcZS3jl7rHfi7p60X7Yoh2Ss3Mt8NDFA&oe=6659373D"/>
-    </details>
+## Opstart-instructies
 
-***
+### 1. Directory aanmaken
+Allereest maken we een directory (folder) aan waarin we ons project zullen maken. Dit kan je doen door simpelweg een folder aan te maken met bijvoorbeeld de naam 'CMS-project' in de File Explorer (Windows) of de Finder (Mac). Je kan dit ook handmatig in de terminal/PowerShell doen door `mkdir CMS-project` uit te voeren.
 
-* ### **[Ghost](https://ghost.org/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://qph.cf2.quoracdn.net/main-qimg-96bed6aa81df84b4094092acd415b34a"/>
-    </details>
+### 2. Yaml-bestand aanmaken met configuraties
 
-***
+```
+version: '3.1'
 
-* ### **[Sitecore](https://www.sitecore.com/)**
-<details>
-    <summary>Klik voor logo</summary>
-    <IMG src="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/062013/sitecore_0.png?itok=ZMQgV0so"/>
-    </details>
+services:
+  drupal:
+    image: drupal:latest
+    ports:
+      - 8080:80
+    volumes:
+      - drupal-data:/var/www/html
+    depends_on:
+      - db
 
-***
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+      MYSQL_DATABASE: drupal
+      MYSQL_USER: drupal
+      MYSQL_PASSWORD: drupal
+    volumes:
+      - db-data:/var/lib/mysql
 
-## CMS - Opdracht
+volumes:
+  drupal-data:
+  db-data:
+```
