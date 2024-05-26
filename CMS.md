@@ -1,5 +1,6 @@
 # CMS (Content Management Systems)
-![](https://www.authortalking.com/wp-content/uploads/2024/05/wordpress-development-company-880x577.png)
+<IMG src="https://www.authortalking.com/wp-content/uploads/2024/05/wordpress-development-company-880x577.png" height="400">
+
 ## Wat is een CMS?
 
 Een **CMS** oftewel **Content Management System** is de software die gebruikt wordt om op een eenvoudige manier inhoud te kunnen maken, beheren en wijzigen op een website. Het handige aan CMS is dat je er geen speciale technische kennis voor moet hebben doordat het zo gebruiksvriendelijk is. Dankzij CMS is het maken en beheren van een website toegankelijk voor iedereen aangezien je hier geen enkele code voor hoeft te schrijven.
@@ -116,32 +117,20 @@ Enkele bekende websites die gebouwd werden aan de hand van Drupal:
 ### 1. Directory aanmaken
 Allereest maken we een directory (folder) aan waarin we ons project zullen maken. Dit kan je doen door simpelweg een folder aan te maken met bijvoorbeeld de naam 'CMS-project' in de File Explorer (Windows) of de Finder (Mac). Je kan dit ook handmatig in de terminal/PowerShell doen door `mkdir CMS-project` uit te voeren.
 
-### 2. Yaml-bestand aanmaken met configuraties
+### 2. Drupal container aanmaken en starten
+Zorg er voor dat de Docker applicatie aan het draaien is op de achtergrond. Nu open je de aangemaakte 'CMS-project' directory in Visual Studio Code. Vervolgens ga je het volgende commando uitvoeren in de terminal binnen je 'CMS-project':   
 
 ```
-version: '3.1'
-
-services:
-  drupal:
-    image: drupal:latest
-    ports:
-      - 8080:80
-    volumes:
-      - drupal-data:/var/www/html
-    depends_on:
-      - db
-
-  db:
-    image: mysql:5.7
-    environment:
-      MYSQL_ROOT_PASSWORD: example
-      MYSQL_DATABASE: drupal
-      MYSQL_USER: drupal
-      MYSQL_PASSWORD: drupal
-    volumes:
-      - db-data:/var/lib/mysql
-
-volumes:
-  drupal-data:
-  db-data:
+docker run --name drupal -p 8080:80 -d  arm64v8/drupal
 ```
+> [!WARNING]  
+> Ik maak hier gebruik van 'arm64v8/drupal' om de juiste image te krijgen die ondersteund wordt door mijn MacBook M1. Indien je op Windows of een oudere Mac werkt, volstaat het om gewoon 'drupal' te gebruiken.
+
+### 3. Navigeren naar het project in de webbrowser
+Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:8080](http://localhost:8080) om de Drupal-installatie verder te zetten.
+
+<br>
+
+<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
+<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
+
