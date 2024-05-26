@@ -147,8 +147,8 @@ Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:80
 
 <br>
 
-<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
-<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
-<img width="700" alt="image" src="https://github.com/arnodeco/project/assets/161699545/596445b2-fcc8-41f9-be70-f55d8d6cb482">
+<img width="650" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
+<img width="650" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
+<img width="650" alt="image" src="https://github.com/arnodeco/project/assets/161699545/596445b2-fcc8-41f9-be70-f55d8d6cb482">
 
 
