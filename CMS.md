@@ -141,6 +141,9 @@ docker run -d --name drupal -p 8080:80 --link mysqlDB -e MYSQL_USERNAME=drupal -
    **Screenshot terminal**
    <img width="1123" alt="image" src="https://github.com/arnodeco/project/assets/161699545/bec0f2ee-d6be-4526-85f6-db50fc301437">
 
+> **Hulpbronnen:**
+> * [Youtube - Drupal installatie met Docker](https://www.youtube.com/watch?v=33K78rUWX0o)
+> * [Docker Hub - Drupal tutorial](https://hub.docker.com/_/drupal)
 
 ### 3. Navigeren naar het project in de webbrowser
 Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:8080](http://localhost:8080) om de Drupal-installatie verder te zetten.
