@@ -159,7 +159,7 @@ Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:80
 > Het 'Databasewachtwoord' is het wachtwoord dat je instelde bij het aanmaken van de container: `... MYSQL_PASSWORD=voorbeeld ...`
 > <br>
 > <br>
-> Onder 'Uitgebreide opties' moet de 'Host' gelijk zijn aan de naam van de database die je aanmaakte: `... --name mysqlDB ...`. <br> Het poortnummer hoef je niet aan te passen.
+> Onder 'Uitgebreide opties' moet de 'Host' gelijk zijn aan de naam van de database die je aanmaakte: `... --name mysqlDB ...` <br> Het poortnummer hoef je niet aan te passen.
 
 <br>
 
