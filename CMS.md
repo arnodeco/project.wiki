@@ -147,8 +147,57 @@ Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:80
 
 <br>
 
-<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
-<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
-<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/596445b2-fcc8-41f9-be70-f55d8d6cb482">
+**Screenshots configuratie Drupal:**
+
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/90abb8c0-bdaa-4b6c-9fe4-3d1f71446770">
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f5bcf482-2fcb-4322-a612-8bd46c157ce8">
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/596445b2-fcc8-41f9-be70-f55d8d6cb482">
+
+<br>
+
+> [!CAUTION]
+> Het 'Databasewachtwoord' is het wachtwoord dat je instelde bij het aanmaken van de container: `... MYSQL_PASSWORD=voorbeeld ...`
+> <br>
+> <br>
+> Onder 'Uitgebreide opties' moet de 'Host' gelijk zijn aan de naam van de database die je aanmaakte: `... --name mysqlDB ...`. <br> Het poortnummer hoef je niet aan te passen.
+
+<br>
+
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/58671f5b-e3ba-4893-adca-eea8887860b5">
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/ceea6879-d927-406f-a3ee-e4ff84f1b468">
+
+<br>
+<br>
+
+> **Na het configureren van je Drupal site krijg je deze pagina te zien:**
+> <br>
+> <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/e5c6e20f-bb38-4407-ac8d-6453f712824d">
+
+<br>
+
+## Website personaliseren
+### 1. Klik bovenaan op inhoud om je eigen pagina aan te maken. Vervolgens klik je op inhoud toevoegen.
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/6b205a38-e03b-4323-b2ba-c5bf1065d421">
+
+<br>
+
+### 2. In dit geval kiezen we voor een eenvoudige pagina
+
+<br>
+
+### 3. Inhoud toevoegen en pagina aanmaken
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/f32e7448-a4ec-4fed-83f3-06f99674966b">
+
+<br>
+
+### 4. Eindresultaat
+![image](https://github.com/arnodeco/project/assets/161699545/e2fa1018-e770-4ffc-94f7-baa5e0321f5e)
+
+
+
+
+
+
+
 
 
