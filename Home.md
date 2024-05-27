@@ -2,5 +2,6 @@
 **Hier zal je allerlei informatie kunnen vinden over wat ik in het vak IT-Landscape allemaal heb gezien.**
 
 # Navigatie
-*  ## [Docker](https://github.com/arnodeco/project/wiki/Docker#docker)
-* ## [CMS](https://github.com/arnodeco/project/wiki/CMS#cms-content-management-systems)
+* ## [Docker](https://github.com/arnodeco/project/wiki/Docker#docker)
+* ## [CMS - Wat is het?](https://github.com/arnodeco/project/wiki/CMS#cms-content-management-systems)
+* ## [CMS - CV Opdracht](https://github.com/arnodeco/project/wiki/CMS#website-personaliseren)
