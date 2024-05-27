@@ -176,12 +176,14 @@ Vervolgens ga je in je webbrowser naar keuze navigeren naar [http://localhost:80
 <br>
 
 ## Website personaliseren
-### 1. Klik bovenaan op inhoud om je eigen pagina aan te maken. Vervolgens klik je op inhoud toevoegen.
+### 1. Pagina aanmaken
+Klik bovenaan op inhoud om je eigen pagina aan te maken. Vervolgens klik je op inhoud toevoegen.
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/6b205a38-e03b-4323-b2ba-c5bf1065d421">
 
 <br>
 
-### 2. In dit geval kiezen we voor een eenvoudige pagina
+### 2. Soort pagina kiezen
+In dit geval kiezen we voor een eenvoudige pagina
 
 <br>
 
