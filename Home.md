@@ -4,5 +4,5 @@
 # Navigatie
 * ## [Docker](https://github.com/arnodeco/project/wiki/Docker#docker)
 * ## [CMS - Wat is het?](https://github.com/arnodeco/project/wiki/CMS#cms-content-management-systems)
-### - [CMS - CV Opdracht](https://github.com/arnodeco/project/wiki/CMS#website-personaliseren)
+* ## [CMS - CV Opdracht](https://github.com/arnodeco/project/wiki/CMS#website-personaliseren)
 * ## [CI/CD](https://github.com/arnodeco/project/wiki/CI-CD#cicd-continuous-integrationcontinuous-delivery)
