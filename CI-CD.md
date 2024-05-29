@@ -8,23 +8,23 @@
 
 ## Voordelen van CI/CD
 
-### Snellere feedback en iteratie
+* ### Snellere feedback en iteratie
 
 CI/CD stelt ontwikkelaars in staat om continu code te integreren en te testen, wat snelle feedback mogelijk maakt. Hierdoor kunnen problemen sneller worden opgespoord en opgelost, wat de ontwikkelcyclus versnelt en de kwaliteit van de software verbetert.
 
-### Automatisering en betrouwbaarheid
+* ### Automatisering en betrouwbaarheid
 
 Door bouw-, test- en implementatieprocessen te automatiseren, zorgt CI/CD voor een betrouwbare en consistente softwarelevering. Automatisering vermindert de kans op menselijke fouten en zorgt voor herhaalbare processen, wat de betrouwbaarheid verhoogt.
 
-### Verbeterde samenwerking
+* ### Verbeterde samenwerking
 
 CI/CD bevordert de samenwerking tussen ontwikkelaars via versiebeheer en geautomatiseerde integratie. Dit maakt het voor teams gemakkelijker om samen te werken en codewijzigingen te integreren, ongeacht hun locatie.
 
-### Verhoogde release-frequentie
+* ### Verhoogde release-frequentie
 
 Met CI/CD kunnen organisaties vaker en betrouwbaarder nieuwe versies uitbrengen. Hierdoor komen nieuwe functies en verbeteringen sneller bij de eindgebruikers, wat de gebruikerservaring verbetert en een concurrentievoordeel oplevert.
 
-### Continue monitoring en feedback
+* ### Continue monitoring en feedback
 
 CI/CD omvat ook voortdurende monitoring van applicatieprestaties en gebruikersfeedback. Dit helpt om problemen in productie te identificeren en snel verbeteringen door te voeren op basis van de gebruikerservaringen.
 
