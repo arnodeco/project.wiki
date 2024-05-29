@@ -30,7 +30,7 @@ CI/CD omvat ook voortdurende monitoring van applicatieprestaties en gebruikersfe
 
 ## CI/CD Pipeline Componenten
 
-
+![](https://assets-global.website-files.com/63be581d2ba7e2379349ddfa/63c401971a14158af72d51a0_ci-cd-pipeline-main.png)
 
 ### Source Code Management (SCM)
 
@@ -42,7 +42,7 @@ CI-servers zoals Jenkins, GitLab en CircleCI bouwen en testen automatisch codewi
 
 ### Continuous Deployment (CD)
 
-CD-tools sturen applicaties automatisch naar verschillende omgevingen (test, staging, productie).
+CD-tools sturen applicaties automatisch naar verschillende omgevingen (review, staging, productie).
 
 ## Basiscommando's voor CI/CD Tools
 
