@@ -2,7 +2,12 @@
 
 ## Inleiding tot Docker
 **Docker** is een **open source platform / computerprogramma** dat men gebruikt voor het ontwikkelen, verzenden en uitvoeren van applicaties die gebruik maken van **container-technologie**. 
-Met Docker kunnen ontwikkelaars eenvoudig applicaties bouwen, verpakken, verzenden en uitvoeren als lichtgewicht, draagbare, onafhankelijke containers, die vrijwel overal kunnen worden uitgevoerd.
+Met Docker kunnen we eenvoudig applicaties bouwen, verpakken, verzenden en uitvoeren als lichtgewichte, draagbare, onafhankelijke containers, die vrijwel overal kunnen worden uitgevoerd. 
+
+
+**Docker** zorgt ervoor dat je applicatie in gecontaineriseerde omgevingen gebouwt wordt en dat maakt dat je je ontwikkelingen gemakkelijker en efficiënter kan gaan bouwen en beheren. Het concept van containers bestaat al sinds **1979**, maar Docker heeft het gebruik ervan veel meer toegankelijk gemaakt. De release van Docker in **2014** heeft het gebruik van containers ook meer een standaard gemaakt voor ontwikkelaars en dat is te zien doordat het meer als **20 miljoen** gebruikers heeft, waaronder enkele grote bedrijven die je vast wel kent zoals: **Netflix, Target en Adobe.**
+
+
 
 ![](https://logz.io/wp-content/uploads/2016/01/docker-facebook.png)
 
