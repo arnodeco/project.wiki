@@ -6,7 +6,7 @@
 
 ![](https://mlops-guide.github.io/MLOps/CICDML/ci-cd.png)
 
-## Voordelen van CI/CD
+## Waarom gebruik maken van CI/CD?
 
 * ### Snellere feedback en iteratie
 
