@@ -6,7 +6,7 @@ Met Docker kunnen ontwikkelaars eenvoudig applicaties bouwen, verpakken, verzend
 
 ![](https://logz.io/wp-content/uploads/2016/01/docker-facebook.png)
 
-## Voordelen van Docker
+## Waarom Docker gebruiken?
 
 * ### Consistentie en portabiliteit:
 De inkapseling van applicaties en hun afhankelijkheid binnen Docker-containers zorgt voor consistente prestaties in verschillende omgevingen. Dit vorkomt het vaak voorkomende probleem dat software perfect functioneert op één machine, maar problemen ondervindt bij de overdracht naar andere ontwikkel-, test- of productieomgevingen.
