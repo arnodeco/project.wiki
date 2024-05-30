@@ -37,7 +37,8 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 
 5. Eens de installatie succesvol is, kan je het installatie-programma sluiten.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/195px-Apple_logo_black.svg.png)
+<IMG src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ed3d547-94ff-48e1-9f20-8c14a7030a02_2000x2000.jpeg" height="200">
+
 ### Docker installeren op Mac
 1. Ga naar de Docker website voor Mac (https://docs.docker.com/desktop/install/mac-install/) en download de Docker Desktop installer voor Mac.
 
