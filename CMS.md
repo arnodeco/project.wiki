@@ -186,7 +186,7 @@ Klik bovenaan op inhoud om je eigen pagina aan te maken. Vervolgens klik je op i
 <br>
 
 ### 2. Soort pagina kiezen
-In dit geval kiezen we voor een eenvoudige pagina
+In dit geval kiezen we voor een eenvoudige pagina, maar gebaseerd op welke content je zou willen toevoegen kan je kiezen voor een andere pagina.
 
 <br>
 
