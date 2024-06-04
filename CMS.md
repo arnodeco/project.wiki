@@ -1,5 +1,5 @@
 # CMS (Content Management Systems)
-<IMG src="https://www.authortalking.com/wp-content/uploads/2024/05/wordpress-development-company-880x577.png" height="400">
+<IMG src="https://res.cloudinary.com/practicaldev/image/fetch/s--ellOj09Q--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/i/4blqfjdhdxw5c0j1v2sv.jpg" height="400">
 
 ## Wat is een CMS?
 
