@@ -111,3 +111,4 @@ deploy_job:
 <sub>[Bron voorbeeld code](https://delta-dev-software.fr/gitlab-ci-cd-with-example)</sub>
 
 ![](https://miro.medium.com/max/3840/1*5YnlTgYQrRExQUzSwR4Opg.png)
+
