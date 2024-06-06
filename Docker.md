@@ -118,7 +118,7 @@ Een Dockerfile is een tekstbestand dat commando's/instructies bevat die gebruikt
 ### Voorbeeld van een Dockerfile:
 In dit geval een voorbeeld hoe een Dockerfile er kan uitzien voor een node.js applicatie:
 
-```docker
+```dockerfile
 # syntax=docker/dockerfile:1
 
 FROM node:18-alpine
