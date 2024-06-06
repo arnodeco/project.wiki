@@ -103,4 +103,10 @@ Je kan nu dubbel checken in de Docker applicatie om te zien of de nieuwe MongoDB
 
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/494cbbf8-7c07-4e0a-8bd5-e2aea751be4e">
 
+## 4. MongoDB Shell openen
 
+Nu dat je MongoDB container is opgestart kan je deze beheren aan de hand van de MongoDB shell. Deze kan je openen door volgende commando uit te voeren in de terminal (nog steeds in je directory):
+
+```
+docker exec -it mongodb_opdracht mongo -u root -p example
+```
