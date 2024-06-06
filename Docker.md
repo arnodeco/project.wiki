@@ -115,6 +115,18 @@ Een Dockerfile is een tekstbestand dat commando's/instructies bevat die gebruikt
 
 ![](https://lh5.googleusercontent.com/9p9MuzvetBV-bRxLg7VlJM1v6UbD5zf2wTYbzJ-Ts8ksglwnOLHgpATH_E-X7Mb_yWzEgWM56xO5kvO0ZvRi7McE_3OTNzAg4-lFyJckFn4X1eAkFPzpUgEyh52gHT-bJqhBAvAYFZ76vfWICJgyERSUTFM_XTmL20oKXJI7vzQYthxF8vmxzYHD1CXx1Q)
 
+### Voorbeeld van een Dockerfile:
+```
+# syntax=docker/dockerfile:1
+
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+```
+
 ## Docker Compose
 Docker Compose is de tool die gebruikt wordt om multi-container Docker-applicvaties te bouwen, definiëren en uit te voeren. Het maakt gebruik van een YAML-configuratiebestand om eenvoudig de services te specifiëren die je applicatie nodig heeft. Deze YAML-bestand voer je met één enkele opdracht uit en het maakt het beheren van applicaties die uit meerdere containers bestaan eenvoudiger.  
 
