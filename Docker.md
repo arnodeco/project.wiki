@@ -128,6 +128,8 @@ RUN yarn install --production
 CMD ["node", "src/index.js"]
 EXPOSE 3000
 ```
+<sub>[Bron voorbeeld code](https://docs.docker.com/get-started/02_our_app/#start-an-app-container)</sub>
+
 
 ## Docker Compose
 Docker Compose is de tool die gebruikt wordt om multi-container Docker-applicvaties te bouwen, definiëren en uit te voeren. Het maakt gebruik van een YAML-configuratiebestand om eenvoudig de services te specifiëren die je applicatie nodig heeft. Deze YAML-bestand voer je met één enkele opdracht uit en het maakt het beheren van applicaties die uit meerdere containers bestaan eenvoudiger.  
