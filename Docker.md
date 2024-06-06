@@ -116,7 +116,7 @@ Een Dockerfile is een tekstbestand dat commando's/instructies bevat die gebruikt
 ![](https://lh5.googleusercontent.com/9p9MuzvetBV-bRxLg7VlJM1v6UbD5zf2wTYbzJ-Ts8ksglwnOLHgpATH_E-X7Mb_yWzEgWM56xO5kvO0ZvRi7McE_3OTNzAg4-lFyJckFn4X1eAkFPzpUgEyh52gHT-bJqhBAvAYFZ76vfWICJgyERSUTFM_XTmL20oKXJI7vzQYthxF8vmxzYHD1CXx1Q)
 
 ### Voorbeeld van een Dockerfile:
-In dit geval een voorbeeld hoe een Dockerfile er kan uitzien voor een node.js applicatie
+In dit geval een voorbeeld hoe een Dockerfile er kan uitzien voor een node.js applicatie:
 
 ```docker
 # syntax=docker/dockerfile:1
@@ -137,3 +137,35 @@ Het concept van Docker blijft hetzelfde bij Docker Compose, alleen kan je nu ver
 Docker Compose vergemakkelijkt het aanmaken van applicaties door standaard een netwerk aan te maken voor je services, waardoor ze eenvoudig met elkaar kunnen gaan communiceren. Ook kan je zelf volumes gaan definiëren om data te gaan opslaan buiten je docker containers.
 
 ![](https://media.licdn.com/dms/image/D4D12AQHyejiPAN-Paw/article-cover_image-shrink_720_1280/0/1707453517262?e=1722470400&v=beta&t=8gXxDuy2KgYtXnLGSQhYt2hhzJaiIi7f9J-x-RYH2J0)
+
+### Voorbeeld Docker Compose
+Hier zie je hoe een docker-compose.yml bestand er zou kunnen uitzien:
+```
+version: '3'
+services:
+  app:
+    image: node:latest
+    container_name: app_main
+    restart: always
+    command: sh -c "yarn install && yarn start"
+    ports:
+      - 8000:8000
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      MYSQL_HOST: localhost
+      MYSQL_USER: root
+      MYSQL_PASSWORD: 
+      MYSQL_DB: test
+  mongo:
+    image: mongo
+    container_name: app_mongo
+    restart: always
+    ports:
+      - 27017:27017
+    volumes:
+      - ~/mongo:/data/db
+volumes:
+  mongodb:
+```
