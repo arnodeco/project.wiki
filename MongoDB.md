@@ -93,7 +93,7 @@ services:
 
 ## 3. MongoDB container aanmaken en opstarten
 
-We hebben nu ons configuratiebestand 'docker-compose.yml' correct aangemaakt. Deze bevat de instructies en eigenschappen voor de MongoDB container op te starten. Zorg ervoor dat je Docker applicatie aan het draaien is (open staat) op je computer. Dit is nodig om de container te kunnen aanmaken. De container kan je simpelweg aanmaken door volgende commando uit te voeren in de terminal in bijvoorbeeld Visual Studio Code:
+We hebben nu ons configuratiebestand 'docker-compose.yml' correct aangemaakt. Deze bevat de instructies en eigenschappen voor de MongoDB container op te starten. Zorg ervoor dat je Docker applicatie aan het draaien is (open staat) op je computer. Dit is nodig om de container te kunnen aanmaken. De container kan je simpelweg aanmaken en opstarten door volgende commando uit te voeren in de terminal in bijvoorbeeld Visual Studio Code:
 ```
 docker-compose up -d
 ```
