@@ -140,7 +140,8 @@ Docker Compose vergemakkelijkt het aanmaken van applicaties door standaard een n
 
 ### Voorbeeld Docker Compose
 Hier zie je hoe een docker-compose.yml bestand er zou kunnen uitzien:
-```
+
+```yaml
 version: '3'
 services:
   app:
