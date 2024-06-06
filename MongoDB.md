@@ -57,7 +57,7 @@ Nu dat je een directory hebt aangemaakt, ga je het essentiële 'docker-compose.y
 
 Als je dit bestand via de terminal aanmakte in Visual Studio Code zoals ik deed, dan zal het automatisch geopend worden. Zo niet, kan je het bestand handmatig openen in je directory binnen Visual Studio Code.
  
-Nu dat we ons **'docker-compose.yml'** bestand hebben aangemaakt, gaan we volgende code toevoegen aan dit bestand:
+Nu dat we ons **'docker-compose.yml'** bestand hebben aangemaakt en geopend, gaan we volgende code toevoegen aan dit bestand:
 
 
 ```yaml
@@ -86,3 +86,9 @@ services:
 ```
 [Bron van code](https://hub.docker.com/_/mongo)
 
+## 3. MongoDB opstarten
+
+We hebben nu ons configuratiebestand 'docker-compose.yml' correct aangemaakt. Deze bevat de instructies en eigenschappen voor de MongoDB container op te starten. Dit kan je simpelweg doen door volgende commando uit te voeren in de terminal in bijvoorbeeld Visual Studio Code:
+```
+docker-compose up -d
+```
