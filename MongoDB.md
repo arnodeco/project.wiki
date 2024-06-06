@@ -92,3 +92,5 @@ We hebben nu ons configuratiebestand 'docker-compose.yml' correct aangemaakt. De
 ```
 docker-compose up -d
 ```
+<img width="620" alt="image" src="https://github.com/arnodeco/project/assets/161699545/8d9e3c0b-5a72-4584-a6ce-878079420dd9">
+
