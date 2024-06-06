@@ -39,8 +39,11 @@ Ondertussen is MongoDB uitgegroeid tot één van de populairste NoSQL-database m
 
 # MongoDB - Opdracht
 ## 1. Directory aanmaken
-We beginnen met het aanmaken van een directory (mapje) waar we het project zullen starten. Je kan dit doen in de File Explorer (Windows) of in de Finder (Mac) op een locatie naar keuze. We kunnen dit ook handmatig doen via de Terminal/PowerShell met volgende commando's.
-
+We beginnen met het aanmaken van een directory (mapje) waar we het project zullen starten. Je kan dit doen in de File Explorer (Windows) of in de Finder (Mac) op een locatie naar keuze. We kunnen dit ook handmatig doen via de Terminal/PowerShell met volgende commando's:
+```
+mkdir MongoDB_opdracht
+cd MongoDB_opdracht
+```
 ![image](https://github.com/arnodeco/project/assets/161699545/b024cb9e-137b-47ba-8402-3c96a682d19e)
 
 > [!NOTE]  
@@ -49,8 +52,10 @@ We beginnen met het aanmaken van een directory (mapje) waar we het project zulle
 
 ## 2. **'docker-compose.yml'** aanmaken in directory
 
-Nu dat je een directory hebt aangemaakt, ga je het essentiële 'docker-compose.yml' bestand aanmaken in deze directory. Dit kan je doen door de directory te openen in een editor zoals Visual Studio Code en een nieuw bestand aan te maken. We kunnen dit ook doen via de terminal waarmee je de directory aanmaakte en opende. Dit kan aan de hand van volgend commando.
-
+Nu dat je een directory hebt aangemaakt, ga je het essentiële 'docker-compose.yml' bestand aanmaken in deze directory. Dit kan je doen door de directory te openen in een editor zoals Visual Studio Code en een nieuw bestand aan te maken. We kunnen dit ook doen via de terminal waarmee je de directory aanmaakte en opende. Dit kan aan de hand van volgend commando:
+```
+code docker-compose.yml
+```
 ![image](https://github.com/arnodeco/project/assets/161699545/3b830f57-aa93-44ce-b615-7af8e99c1063)
 > [!NOTE]  
 > `code docker-compose.yml` maakt een bestand aan met de naam 'docker-compose.yml'.
