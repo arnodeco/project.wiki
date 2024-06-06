@@ -103,10 +103,25 @@ Je kan nu dubbel checken in de Docker applicatie om te zien of de nieuwe MongoDB
 
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/494cbbf8-7c07-4e0a-8bd5-e2aea751be4e">
 
-## 4. MongoDB Shell openen
+## 4. MongoDB beheren
 
-Nu dat je MongoDB container is opgestart kan je deze beheren aan de hand van de MongoDB shell. Deze kan je openen door volgende commando uit te voeren in de terminal (nog steeds in je directory):
+Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en beheren. Je kan dit doen door te surfen naar de localhost port die je definieerde in je docker-compose.yml bestand. In mijn geval is dat dus <a>http://localhost:8081/</a>. Je kan dit ook doen door in je Docker app op de port te klikken.
 
-```
-docker exec -it mongodb_opdracht mongo -u root -p example
-```
+<br>
+
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/2e0281cc-c68c-42cc-bda4-4f1a82e184e6">
+
+<br>
+
+1. Als je naar de port van je MongoDB container gaat op je localhost, zou je deze pagina moeten zien:
+
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/a657154c-9626-4ec0-83b8-7385c2edb135">
+
+2. Hier kan je een nieuwe database aanmaken aan de hand van de create database knop:
+
+<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/59f28144-1d46-463e-8219-2340b61d259c">
+
+3. Als je links van deze aangemaakte database op View klikt kan je nieuwe collecties toevoegen:
+<img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/28f71d9d-d802-4303-9f69-dc4338a22b49">
+
+
