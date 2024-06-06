@@ -87,7 +87,7 @@ Drupal is een gebruiksvriendelijke en flexibele open-source CMS dat makkelijk ge
 Drupal maakt gebruik van **WYSIWYG** (What You See Is What You Get) editors. Dit zijn editors die makkelijk te gebruiken zijn voor mensen die weinig of geen kennis hebben van programmeertalen. Drupal werkt al 10+ jaar samen met **CKEditor**. Dit is de standaard editor van Drupal, maar andere editors zoals **EpicEditor, FCKeditor, jWYSIWYG, markItUp, NicEdit,  TinyMCE,  Whizzywig** en **WYMeditor** worden ook ondersteund.
 
 <details>
-    <summary><strong>Drupal en CKEditor development tijdlijn</strong></summary>
+    <summary><strong>Drupal en CKEditor development tijdlijn (klik)</strong></summary>
     <IMG src="https://cdn.buttercms.com/e2C1hsmQZWsimto1raoZ"/>
     </details>
 
