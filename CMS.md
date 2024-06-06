@@ -52,7 +52,7 @@ Een CMS bestaat meestal uit verschillende componenten zoals een database, een ba
 > <details>
 >     <summary>Klik voor logo</summary>
 > <br>
->     <IMG src="https://logowik.com/content/uploads/images/webflow-new2506.logowik.com.webp"/>
+>     <IMG src="https://logowik.com/content/uploads/images/webflow-new2506.logowik.com.webp" width="400" />
 >     </details>
 
 ***
