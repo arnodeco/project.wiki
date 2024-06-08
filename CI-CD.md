@@ -220,14 +220,14 @@ Als alles goed is gegaan, zal je nu je bestanden in je Github repository zien st
 <img width="936" alt="image" src="https://github.com/arnodeco/project/assets/161699545/d3c37fb5-9a84-4ca6-855a-ee0ba9463d6b">
 
 ## 8. Directory aanmaken op Docker Hub
-Nu zal je eerst een directory moeten aanmaken op Docker Hub waarmee je jouw action zal verbinden. Dit doe je door in te loggen op de Docker Hub site en vervolgens een nieuwe repository aan te maken. Je hoeft hier niets in te plaatsen.
+Nu zal je eerst een directory moeten aanmaken op Docker Hub waarmee je jouw action zal verbinden. Dit doe je door in te loggen op Docker Hub en vervolgens een nieuwe repository aan te maken. Je hoeft hier niets in te plaatsen, aangezien onze Workflow Action dit automatisch zal doen.
 
 <img width="795" alt="image" src="https://github.com/arnodeco/project/assets/161699545/13737609-cde5-4227-826d-6a1951855173">
 
 <br>
 
 ## 9. Docker Hub inloggegevens toevoegen aan GitHub Secrets
-In de **stap 10** zullen we een workflow bestand aanmaken, maar die maakt gebruik van je inloggegevens van Docker Hub om hiermee te kunnen verbinden. Het is natuurlijk niet zo veilig om je inloggegevens rechtstreeks hier in te plaatsen, daarom zullen we gebruik maken van GitHub secrets om je Docker Hub passwoord en username te definiëren.
+In de **stap 10** zullen we een workflow bestand aanmaken, maar die maakt gebruik van je inloggegevens van Docker Hub om te kunnen verbinden. Het is natuurlijk niet zo veilig om je inloggegevens rechtstreeks hier in te plaatsen, daarom zullen we gebruik maken van GitHub secrets om je Docker Hub passwoord en username te definiëren en geheim te houden.
 
 <br>
 
@@ -281,15 +281,15 @@ jobs:
 
 ```
 > [!IMPORTANT]
-> `gebruikersnaam/repo-naam:latest` moet overeen komen met de repository die je aanmakte op Docker Hub in stap 8. In mijn geval is dat dus `arnodeco/docker-image`.
+> `gebruikersnaam/repo-naam:latest` moet overeen komen met de repository die je aanmaakte op Docker Hub in stap 8. In mijn geval is dat dus `arnodeco/docker-image:latest`.
 
 > [!Note]
-> Merk op hoe de `username` en `password` in dit bestand worden gedefinieerd met de **repository secrets** die we in stap 9 toevoegde!
+> Merk op hoe `username` en `password` in dit bestand worden gedefinieerd aan de hand van de **repository secrets** die we in stap 9 toevoegde!
 
 <br>
 
 ## 11. Workflow bestand pushen
-Nu dat je je workflow bestand hebt aangemaakt ga je deze pushen naar je Github repository en dan zal je zien dat de Workflow action wordt toegevoegd onder de **Actions**!
+Nu dat je je workflow bestand hebt aangemaakt ga je deze pushen naar je Github repository en dan zal je zien dat de Workflow action wordt toegevoegd bij **Actions**!
 
 <br>
 
@@ -306,3 +306,6 @@ git push origin main
 Wacht nu enkele seconden en je zal onder de Actions tab je Action Workflow in actie zien!
 
 <img width="1440" alt="Untitled 2" src="https://github.com/arnodeco/project/assets/161699545/ce89b7b4-4310-4429-99db-e2cc973298d8">
+
+<img width="1440" alt="image" src="https://github.com/arnodeco/project/assets/161699545/a7b4a387-fc2e-4e6f-9cbb-223f5292b7a3">
+
