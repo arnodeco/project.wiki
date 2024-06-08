@@ -141,9 +141,33 @@ EXPOSE 3000
 > Vergeet dit bestand uiteraard niet op te slaan (CTRL + S).
 
 ## 3. Image bouwen met de terminal
-Nu dat je de Dockerfile hebt met de benodigde criteria, ga je afbeelding bouwen aan de hand van volgend commando uit te voeren in de terminal van Visual Studio Code:
+Nu dat je de Dockerfile hebt aangemaakt met de benodigde criteria, check je eerst of de Docker applicatie open staat op je computer (anders kan hij de app niet bouwen). Als dat gebeurt is ga je de image bouwen door het volgende commando uit te voeren in de terminal van Visual Studio Code:
 ```
 docker build -t getting-started .
 ```
+<img width="764" alt="image" src="https://github.com/arnodeco/project/assets/161699545/e743a742-892a-4235-aa9b-60bd0326a713">
 
+> [!NOTE]  
+> Je terminal zou er ongeveer zo moeten uitzien.
 
+## 4. Een app-cointainer starten
+Nu dat je afbeelding gebouwd is kan je deze ook gaan uitvoeren in een container. Dit kan je doen met het volgende commando:
+```
+docker run -dp 127.0.0.1:3000:3000 getting-started
+```
+> [!NOTE]  
+>`-dp` zorgt voert de container op de achtergond uit (--detach) en creëert een poorttoewijzing tussen de host en de container (--publish). In dit geval publiceert poort `3000` van de container naar `127.0.0.1:3000` oftewel `localhost:3000` op de host. Als je geen poorttoewijzing definieert zou je geen toegang hebben tot de app vanaf de host.
+
+## 5. Je applicatie openen
+Nu dat de image werd gebouwd en je deze hebt gestart in een container, kan je deze gebruiken op de poort die je eerder definieerde.
+In dit geval is dat dus op [http://localhost:3000](http://localhost:3000).
+
+<img width="995" alt="image" src="https://github.com/arnodeco/project/assets/161699545/a9db2357-a5a5-4c46-a91a-de99f2fe038a">
+
+<br>
+
+Voeg wat items toe om te testen of de app correct werkt:
+
+<img width="995" alt="image" src="https://github.com/arnodeco/project/assets/161699545/0cd1fcc1-c968-4ab5-989e-1a1ab4187976">
+
+## 6. Github Secrets aanvullen met Docker Hub gegevens
