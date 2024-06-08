@@ -27,8 +27,11 @@ Dit zijn allemaal Major Releases van MongoDB, tussen deze Major Releases zijn er
 <img src="https://dl-harmonyos.51cto.com/images/202212/625c4a08787d285046e5281e607f5da2af4a51.png">
 
 <br>
+<br>
 
 Ondertussen is MongoDB uitgegroeid tot één van de populairste NoSQL-database modellen ter wereld. Het wordt gebruikt door tienduizenden organisaties en veel ontwikkelaars zijn er een grote fan van. MongoDB zal dus zeker nog heel lang blijven bestaan en dankzij de consistente releases, alsmaar beter worden.
+
+<br>
 
 ## Enkele bedrijven die MongoDB gebruiken
 <img src="https://1000logos.net/wp-content/uploads/2018/10/Ebay-Logo-1-500x313.png" height="100">
@@ -36,6 +39,8 @@ Ondertussen is MongoDB uitgegroeid tot één van de populairste NoSQL-database m
 <img src="https://1000logos.net/wp-content/uploads/2019/05/Electronic-Arts-logo.png" height="100">
 <img src="https://magioni.com/wp-content/uploads/2019/10/Albert-Heijn-Logo-1.png" height="80">
 <img src="https://webimages.mongodb.com/_com_assets/cms/ltd6mykjv19wugwdy-SEGA_logo.svg?auto=format%252Ccompress" height="60">
+
+<br>
 
 # MongoDB - Opdracht
 ## 1. Directory aanmaken
@@ -50,6 +55,8 @@ cd MongoDB_opdracht
 > `mkdir MongoDB_opdracht` maakt een directory aan op huidige locatie. <br>
 > `cd MongoDB_opdracht` navigeert naar deze directory, zodat je er in verder kan werken.
 
+<br>
+
 ## 2. **'docker-compose.yml'** aanmaken in directory
 
 Nu dat je een directory hebt aangemaakt, ga je het essentiële 'docker-compose.yml' bestand aanmaken in deze directory. Dit kan je doen door de directory te openen in een editor zoals Visual Studio Code en een nieuw bestand aan te maken. We kunnen dit ook doen via de terminal waarmee je de directory aanmaakte en opende. Dit kan aan de hand van volgend commando:
@@ -60,7 +67,9 @@ code docker-compose.yml
 > [!NOTE]  
 > `code docker-compose.yml` maakt een bestand aan met de naam 'docker-compose.yml'.
 
-Als je dit bestand via de terminal aanmakte in Visual Studio Code zoals ik deed, dan zal het automatisch geopend worden. Zo niet, kan je het bestand handmatig openen in je directory binnen Visual Studio Code.
+<br>
+
+Als je dit bestand via de terminal aanmaakte in Visual Studio Code zoals ik deed, dan zal het automatisch geopend worden. Zo niet, kan je het bestand handmatig openen in je directory binnen Visual Studio Code.
  
 Nu dat we ons **'docker-compose.yml'** bestand hebben aangemaakt en geopend, gaan we volgende code toevoegen aan dit bestand:
 
@@ -91,6 +100,8 @@ services:
 ```
 [Bron van code](https://hub.docker.com/_/mongo)
 
+<br>
+
 ## 3. MongoDB container aanmaken en opstarten
 
 We hebben nu ons configuratiebestand 'docker-compose.yml' correct aangemaakt. Deze bevat de instructies en eigenschappen voor de MongoDB container op te starten. Zorg ervoor dat je Docker applicatie aan het draaien is (open staat) op je computer. Dit is nodig om de container te kunnen aanmaken. De container kan je simpelweg aanmaken en opstarten door volgende commando uit te voeren in de terminal in bijvoorbeeld Visual Studio Code:
@@ -99,9 +110,14 @@ docker-compose up -d
 ```
 <img width="620" alt="image" src="https://github.com/arnodeco/project/assets/161699545/8d9e3c0b-5a72-4584-a6ce-878079420dd9">
 
+
+<br>
+
 Je kan nu dubbel checken in de Docker applicatie om te zien of de nieuwe MongoDB container correct werd aangemaakt en gestart.
 
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/494cbbf8-7c07-4e0a-8bd5-e2aea751be4e">
+
+<br>
 
 ## 4. MongoDB beheren
 
@@ -112,14 +128,21 @@ Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en behere
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/2e0281cc-c68c-42cc-bda4-4f1a82e184e6">
 
 <br>
+<br>
 
 1. Als je naar de port van je MongoDB container gaat op je localhost, zou je deze pagina moeten zien:
 
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/a657154c-9626-4ec0-83b8-7385c2edb135">
 
+<br>
+<br>
+
 2. Hier kan je een nieuwe database aanmaken aan de hand van de create database knop:
 
 <img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/59f28144-1d46-463e-8219-2340b61d259c">
+
+<br>
+<br>
 
 3. Als je links van deze aangemaakte database op View klikt kan je nieuwe collecties toevoegen:
 <img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/28f71d9d-d802-4303-9f69-dc4338a22b49">
