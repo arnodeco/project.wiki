@@ -156,7 +156,14 @@ Nu dat je afbeelding gebouwd is kan je deze ook gaan uitvoeren in een container.
 docker run -dp 127.0.0.1:3000:3000 getting-started
 ```
 > [!NOTE]  
->`-dp` zorgt voert de container op de achtergond uit (--detach) en creëert een poorttoewijzing tussen de host en de container (--publish). In dit geval publiceert poort `3000` van de container naar `127.0.0.1:3000` oftewel `localhost:3000` op de host. Als je geen poorttoewijzing definieert zou je geen toegang hebben tot de app vanaf de host.
+>`-dp` voert de container op de achtergond uit (--detach) en creëert een poorttoewijzing tussen de host en de container (--publish). In dit geval publiceert poort `3000` van de container naar `127.0.0.1:3000` oftewel `localhost:3000` op de host. Als je geen poorttoewijzing definieert zou je geen toegang hebben tot de app vanaf de host.
+
+<br>
+
+Je kan altijd dubbelchecken in de Docker app of de container effectief werd aangemaakt en opgestart:
+
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/96be2d1d-d1cd-49f6-a19e-c3c88cb86377">
+
 
 ## 5. Je applicatie openen
 Nu dat de image werd gebouwd en je deze hebt gestart in een container, kan je deze gebruiken op de poort die je eerder definieerde.
@@ -170,4 +177,115 @@ Voeg wat items toe om te testen of de app correct werkt:
 
 <img width="995" alt="image" src="https://github.com/arnodeco/project/assets/161699545/0cd1fcc1-c968-4ab5-989e-1a1ab4187976">
 
-## 6. Github Secrets aanvullen met Docker Hub gegevens
+## 6. Applicatie toevoegen aan de repository
+Nu dat we succesvol een app hebben gebouwd en gestart kunnen we deze gaan toevoegen aan de Github repository zodat we er een Github Actions Workflow mee kunnen maken.
+<br>
+Dit kan je doen door je lokale directory te verbinden met de Github repo met volgende commando:
+
+```git
+git remote add origin https://github.com/arnodeco/project.git
+```
+
+
+Vervolgens ga je je lokale bestanden toevoegen en comitten aan de hand van:
+
+```git
+git add .
+git commit -m "Bestanden toevoegen aan repo"
+```
+
+En dan nu kan je eindelijk je bestanden gaan pushen naar je repo met dit commando:
+
+```git
+git push -u origin main
+```
+
+
+Als alles goed is gegaan, zal je nu je bestanden in je Github repository zien staan.
+
+
+<img width="936" alt="image" src="https://github.com/arnodeco/project/assets/161699545/d3c37fb5-9a84-4ca6-855a-ee0ba9463d6b">
+
+## 8. Directory aanmaken op Docker Hub
+Nu zal je eerst een directory moeten aanmaken op Docker Hub waarmee je jouw action zal verbinden. Dit doe je door in te loggen op de Docker Hub site en vervolgens een nieuwe repository aan te maken. Je hoeft hier niets in te plaatsen.
+
+<img width="795" alt="image" src="https://github.com/arnodeco/project/assets/161699545/13737609-cde5-4227-826d-6a1951855173">
+
+
+## 9. Docker Hub inloggegevens toevoegen aan GitHub Secrets
+In de **stap 10** zullen we een workflow bestand aanmaken, maar die maakt gebruik van je inloggegevens van Docker Hub om hiermee te kunnen verbinden. Het is natuurlijk niet zo veilig om je inloggegevens rechtstreeks hier in te plaatsen, daarom zullen we gebruik maken van GitHub secrets om je Docker Hub passwoord en username te definiëren.
+
+<br>
+
+Je doet dit door bovenaan naar de **Settings** te navigeren en links onder **Secrets and Variables** op **Actions** te klikken. Hier kan je dan twee nieuwe **repository secrets** toevoegen voor zowel je Docker Hub username als je password. Doe dit met de volgende naamgevingen: ```DOCKER_USERNAME``` en ```DOCKER_PASSWORD```.
+
+<img width="900" alt="Untitled" src="https://github.com/arnodeco/project/assets/161699545/9662b469-3d68-4c6a-96c2-83ee3b035dfd">
+
+
+<img width="795" alt="image" src="https://github.com/arnodeco/project/assets/161699545/3524bd7f-9048-4b8c-84e9-2cf62cbf410f">
+
+
+## 10. Workflow bestand aanmaken
+Om een Action Workflow te kunnen maken die de Docker image gaat bouwen en pushen, hebben we een workflow bestand nodig. Hiervoor maak je eerst een mapje `.github/workflows` in je directory. In dit mapje steek je vervolgens een yml bestand. In dit geval noem ik het `docker-image.yml`.
+
+<img width="188" alt="image" src="https://github.com/arnodeco/project/assets/161699545/91426a7e-5417-4807-937a-7f84b089f42a">
+
+
+In dit bestand ga vervolgens deze code plakken:
+
+```yml
+name: Docker image build and push
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v2
+
+    - name: Log in to Docker Hub
+      uses: docker/login-action@v2
+      with:
+        username: ${{ secrets.DOCKER_USERNAME }}
+        password: ${{ secrets.DOCKER_PASSWORD }}
+
+    - name: Build and push Docker image
+      uses: docker/build-push-action@v2
+      with:
+        push: true
+        tags: gebruikersnaam/repo-naam:latest
+
+```
+> [!IMPORTANT]
+> `gebruikersnaam/repo-naam:latest` moet overeen komen met de repository die je aanmakte op Docker Hub in stap 8. In mijn geval is dat dus `arnodeco/docker-image`.
+
+> [!Note]
+> Merk op hoe de `username` en `password` in dit bestand worden gedefinieerd met de **repository secrets** die we in stap 9 toevoegde!
+
+## 11. Workflow bestand pushen
+Nu dat je je workflow bestand hebt aangemaakt ga je deze pushen naar je Github repository en dan zal je zien dat de Workflow action wordt toegevoegd onder de **Actions**!
+
+<br>
+
+Je workflow bestand pushen doe je aan de hand van deze commando's:
+
+```git
+git add .github/workflows/docker-image.yml
+git commit -m "Github Actions Workflow bestand toevoegen"
+git push origin main
+```
+
+<br>
+
+Wacht nu enkele seconden en je zal onder de Actions tab je Action Workflow in actie zien!
+
+<img width="1440" alt="Untitled 2" src="https://github.com/arnodeco/project/assets/161699545/ce89b7b4-4310-4429-99db-e2cc973298d8">
