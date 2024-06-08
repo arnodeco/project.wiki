@@ -112,3 +112,38 @@ deploy_job:
 
 ![](https://miro.medium.com/max/3840/1*5YnlTgYQrRExQUzSwR4Opg.png)
 
+# CI/CD - Opdracht
+
+## 1. Broncode van de app klonen
+Voor we de applicatie gaan kunnen uitvoeren moeten we natuurlijk de broncode lokaal op onze pc zetten. Dit kan je doen door volgend git commando uit te voeren in bijvoorbeeld Visual Studio Code:
+```
+git clone https://github.com/docker/getting-started-app.git
+```
+![image](https://github.com/arnodeco/project/assets/161699545/a8ef63f9-9200-4534-9402-3ebbc6dba066)
+> [!NOTE]  
+> Indien de gekloonde app niet automatisch wordt geopend, kan je deze handmatig openen in VS Code. Je vind de app terug in de directory waar je het git commando uitvoerde. In mijn geval is dat dus in het mapje 'arnod' in de 'Users' map op mijn C-schijf.
+
+## 2. Dockerfile aanmaken
+Eens je de getting-started-app hebt gekloond en geopend, ga je een `Dockerfile` aanmaken ter hoogte van het `package.json` bestand. In dit bestand voeg je dan volgende code toe:
+```Dockerfile
+# syntax=docker/dockerfile:1
+
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+EXPOSE 3000
+```
+![image](https://github.com/arnodeco/project/assets/161699545/2add4216-7a27-41b2-b96c-5e19c7a3c864)
+![image](https://github.com/arnodeco/project/assets/161699545/d4ea7009-6de1-46ec-9b9f-1d56c7e0dd40)
+> [!IMPORTANT]  
+> Vergeet dit bestand uiteraard niet op te slaan (CTRL + S).
+
+## 3. Image bouwen met de terminal
+Nu dat je de Dockerfile hebt met de benodigde criteria, ga je afbeelding bouwen aan de hand van volgend commando uit te voeren in de terminal van Visual Studio Code:
+```
+docker build -t getting-started .
+```
+
+
