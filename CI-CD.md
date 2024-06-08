@@ -123,6 +123,8 @@ git clone https://github.com/docker/getting-started-app.git
 > [!NOTE]  
 > Indien de gekloonde app niet automatisch wordt geopend, kan je deze handmatig openen in VS Code. Je vind de app terug in de directory waar je het git commando uitvoerde. In mijn geval is dat dus in het mapje 'arnod' in de 'Users' map op mijn C-schijf.
 
+<br>
+
 ## 2. Dockerfile aanmaken
 Eens je de getting-started-app hebt gekloond en geopend, ga je een `Dockerfile` aanmaken ter hoogte van het `package.json` bestand. In dit bestand voeg je dan volgende code toe:
 ```Dockerfile
@@ -140,6 +142,8 @@ EXPOSE 3000
 > [!IMPORTANT]  
 > Vergeet dit bestand uiteraard niet op te slaan (CTRL + S).
 
+<br>
+
 ## 3. Image bouwen met de terminal
 Nu dat je de Dockerfile hebt aangemaakt met de benodigde criteria, check je eerst of de Docker applicatie open staat op je computer (anders kan hij de app niet bouwen). Als dat gebeurt is ga je de image bouwen door het volgende commando uit te voeren in de terminal van Visual Studio Code:
 ```
@@ -149,6 +153,8 @@ docker build -t getting-started .
 
 > [!NOTE]  
 > Je terminal zou er ongeveer zo moeten uitzien.
+
+<br>
 
 ## 4. Een app-cointainer starten
 Nu dat je afbeelding gebouwd is kan je deze ook gaan uitvoeren in een container. Dit kan je doen met het volgende commando:
@@ -164,6 +170,7 @@ Je kan altijd dubbelchecken in de Docker app of de container effectief werd aang
 
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/96be2d1d-d1cd-49f6-a19e-c3c88cb86377">
 
+<br>
 
 ## 5. Je applicatie openen
 Nu dat de image werd gebouwd en je deze hebt gestart in een container, kan je deze gebruiken op de poort die je eerder definieerde.
@@ -172,10 +179,13 @@ In dit geval is dat dus op [http://localhost:3000](http://localhost:3000).
 <img width="995" alt="image" src="https://github.com/arnodeco/project/assets/161699545/a9db2357-a5a5-4c46-a91a-de99f2fe038a">
 
 <br>
+<br>
 
 Voeg wat items toe om te testen of de app correct werkt:
 
 <img width="995" alt="image" src="https://github.com/arnodeco/project/assets/161699545/0cd1fcc1-c968-4ab5-989e-1a1ab4187976">
+
+<br>
 
 ## 6. Applicatie toevoegen aan de repository
 Nu dat we succesvol een app hebben gebouwd en gestart kunnen we deze gaan toevoegen aan de Github repository zodat we er een Github Actions Workflow mee kunnen maken.
@@ -186,6 +196,7 @@ Dit kan je doen door je lokale directory te verbinden met de Github repo met vol
 git remote add origin https://github.com/arnodeco/project.git
 ```
 
+<br>
 
 Vervolgens ga je je lokale bestanden toevoegen en comitten aan de hand van:
 
@@ -193,13 +204,15 @@ Vervolgens ga je je lokale bestanden toevoegen en comitten aan de hand van:
 git add .
 git commit -m "Bestanden toevoegen aan repo"
 ```
+<br>
 
-En dan nu kan je eindelijk je bestanden gaan pushen naar je repo met dit commando:
+Nu kan je dan eindelijk je bestanden gaan pushen naar je repo met dit commando:
 
 ```git
 git push -u origin main
 ```
 
+<br>
 
 Als alles goed is gegaan, zal je nu je bestanden in je Github repository zien staan.
 
@@ -211,6 +224,7 @@ Nu zal je eerst een directory moeten aanmaken op Docker Hub waarmee je jouw acti
 
 <img width="795" alt="image" src="https://github.com/arnodeco/project/assets/161699545/13737609-cde5-4227-826d-6a1951855173">
 
+<br>
 
 ## 9. Docker Hub inloggegevens toevoegen aan GitHub Secrets
 In de **stap 10** zullen we een workflow bestand aanmaken, maar die maakt gebruik van je inloggegevens van Docker Hub om hiermee te kunnen verbinden. Het is natuurlijk niet zo veilig om je inloggegevens rechtstreeks hier in te plaatsen, daarom zullen we gebruik maken van GitHub secrets om je Docker Hub passwoord en username te definiëren.
@@ -230,6 +244,7 @@ Om een Action Workflow te kunnen maken die de Docker image gaat bouwen en pushen
 
 <img width="188" alt="image" src="https://github.com/arnodeco/project/assets/161699545/91426a7e-5417-4807-937a-7f84b089f42a">
 
+<br>
 
 In dit bestand ga vervolgens deze code plakken:
 
@@ -270,6 +285,8 @@ jobs:
 
 > [!Note]
 > Merk op hoe de `username` en `password` in dit bestand worden gedefinieerd met de **repository secrets** die we in stap 9 toevoegde!
+
+<br>
 
 ## 11. Workflow bestand pushen
 Nu dat je je workflow bestand hebt aangemaakt ga je deze pushen naar je Github repository en dan zal je zien dat de Workflow action wordt toegevoegd onder de **Actions**!
