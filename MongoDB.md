@@ -147,4 +147,17 @@ Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en behere
 3. Als je links van deze aangemaakte database op View klikt kan je nieuwe collecties toevoegen:
 <img width="600" alt="image" src="https://github.com/arnodeco/project/assets/161699545/28f71d9d-d802-4303-9f69-dc4338a22b49">
 
+<br>
+<br>
+
+4. Op dit volgende scherm krijg je je nieuwe collectie te zien:
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/83bfae41-6b96-4128-8967-b4c59aa47e9d">
+
+<br>
+<br>
+
+5. Hier kan je dan een nieuw document of nieuwe index plaatsen:
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/b049cf58-73d0-4c0a-841e-6705bb935845">
+<img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/45f43bf6-89de-428e-bc53-b35451d0bdcb">
+
 
