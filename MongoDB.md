@@ -82,6 +82,7 @@ services:
 
   mongo:
     image: mongo
+    container_name: my_mongo
     restart: always
     environment:
       MONGO_INITDB_ROOT_USERNAME: root
