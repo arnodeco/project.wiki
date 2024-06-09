@@ -168,8 +168,60 @@ Natuurlijk kan je je aangemaakte MongoDB ook beheren via commando's in je termin
 ```bash
 docker exec -it my_mongo mongo -u root -p example
 ```
+ <br>
 
+Eens je verbonden bent met deze MongoDB Shell, kan je allerlei verschillende commando's gaan uitvoeren.
 
+### CRUD Commando's
 
+Invoegen van data in de databank. In dit geval Arno met leeftijd 21:
 
+```javascript
+db.collection.insert({ name: "Arno", age: 21 })
+```
+
+<br>
+
+Opzoeken van data in de databank:
+
+```javascript
+db.collection.find({ name: "Arno" })
+```
+
+<br>
+
+Bewerken/updaten van data in de databank. In dit geval wordt leeftijd van `Arno` ingesteld op `22`:
+
+```javascript
+db.collection.update({ name: "Arno" }, { $set: { age: 22 } })
+```
+
+<br>
+
+Verwijderen van data uit de databank. Hier wordt de pas toegevoegde `Arno` collectie verwijderd samen met de bijhorende data:
+
+```javascript
+db.collection.remove({ name: "Arno" })
+```
+
+<br>
+
+### Backups
+
+Je kan ook backups gaan maken aan de hand van deze MongoDB Shell. Dat doe je met dit commando:
+
+```bash
+docker exec -it my_mongo mongodump --username=root --password=example --out=/data/backup
+```
+
+> [!NOTE]  
+> De back-up wordt hier opgeslagen in de `/data/backup` directory in de container.
+
+<br>
+
+Naast backups te maken moet je ze natuurlijk ook kunnen herstellen, hiervoor gebruik je het `mongorestore` commando:
+
+```bash
+docker exec -it my_mongo mongorestore --username=root --password=example /data/backup
+```
 
