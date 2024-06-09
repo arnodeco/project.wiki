@@ -75,30 +75,23 @@ Nu dat we ons **'docker-compose.yml'** bestand hebben aangemaakt en geopend, gaa
 
 
 ```yaml
-# Use root/example as user/password credentials
-version: '3.1'
+version: '3.8'
 
 services:
-
-  mongo:
-    image: mongo
-    restart: always
+  mongodb:
+    image: mongo:latest
+    container_name: my_mongo
+    ports:
+      - "27017:27017"
     environment:
       MONGO_INITDB_ROOT_USERNAME: root
       MONGO_INITDB_ROOT_PASSWORD: example
+    volumes:
+      - mongo-data:/data/db
 
-  mongo-express:
-    image: mongo-express
-    restart: always
-    ports:
-      - 8081:8081
-    environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: root
-      ME_CONFIG_MONGODB_ADMINPASSWORD: example
-      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
-      ME_CONFIG_BASICAUTH: false
+volumes:
+  mongo-data:
 ```
-[Bron van code](https://hub.docker.com/_/mongo)
 
 <br>
 
@@ -119,7 +112,7 @@ Je kan nu dubbel checken in de Docker applicatie om te zien of de nieuwe MongoDB
 
 <br>
 
-## 4. MongoDB beheren
+## 4. MongoDB beheren via de MongoDB UI
 
 Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en beheren. Je kan dit doen door te surfen naar de localhost port die je definieerde in je docker-compose.yml bestand. In mijn geval is dat dus <a>http://localhost:8081/</a>. Je kan dit ook doen door in je Docker app op de port te klikken.
 
@@ -159,5 +152,15 @@ Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en behere
 5. Hier kan je dan een nieuw document of nieuwe index plaatsen:
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/b049cf58-73d0-4c0a-841e-6705bb935845">
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/45f43bf6-89de-428e-bc53-b35451d0bdcb">
+
+## 5. MongoDB beheren via MongoDB Shell
+Natuurlijk kan je je aangemaakte MongoDB ook beheren via commando's in je terminal. Hiervoor moet je eerst verbinden met de MongoDB shell aan de hand van dit commando:
+
+```bash
+docker exec -it my_mongo mongo -u root -p example
+```
+
+
+
 
 
