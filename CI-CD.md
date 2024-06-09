@@ -53,7 +53,7 @@ git clone <repository_url>
 
 ### Git Commit
 
-Met dit commando leg je wijzigingen vast in de lokale repository.
+Met dit commando kan je wijzigingen vastleggen in je repository en eigen boodschap toevoegen die verduidelijkt wat je precies hebt veranderd.
 
 ```
 git commit -m "Commit boodschap"
@@ -61,15 +61,15 @@ git commit -m "Commit boodschap"
 
 ### Git Push
 
-Stuur je lokale commits naar een remote repository.
+Met git push stuur je je lokale bestanden/wijzegingen naar je repository. Hiervoor moet je specifiëren op welke branch je het wilt zetten.
 
 ```
-git push origin <branch_name>
+git push origin <branch_naam>
 ```
 
 ### Docker Build
 
-Bouw Docker images vanuit een Dockerfile.
+Met Docker Build bouw je een image gebaseerd op je configuraties in je Dockerfile.
 
 ```
 docker build <image>
@@ -77,7 +77,7 @@ docker build <image>
 
 ### Docker Push
 
-Stuur een Docker image naar een Docker registry.
+%et Docker Push kan je je Docker image gaan pushen/plaatsen in je Docker registry.
 
 ```
 docker push <image>
