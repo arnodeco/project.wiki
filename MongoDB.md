@@ -162,6 +162,8 @@ Nu dat je MongoDB container is opgestart kan je deze ook gaan bekijken en behere
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/b049cf58-73d0-4c0a-841e-6705bb935845">
 <img width="800" alt="image" src="https://github.com/arnodeco/project/assets/161699545/45f43bf6-89de-428e-bc53-b35451d0bdcb">
 
+[Voorbeeld gevens invoeren](https://www.mongodb.com/docs/manual/core/document/)
+
 ## 5. MongoDB beheren via MongoDB Shell
 Natuurlijk kan je je aangemaakte MongoDB ook beheren via commando's in je terminal. Hiervoor moet je eerst verbinden met de MongoDB shell aan de hand van dit commando:
 
