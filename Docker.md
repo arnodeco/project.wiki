@@ -56,7 +56,7 @@ De mogelijkheid om Docker-images makkelijk te delen via Docker Hub of andere con
 ## Basiscommando's
 * ### Docker run
 
-Wordt gebruikt om een nieuwe container aan te maken en te starten gebaseerd op een zelfgekozen Docker-image.
+Docker run wordt gebruikt om een nieuwe container aan te maken en te starten. Dit wordt gedaan voor een Docker image die je zelf kiest. Je kan bijvoorbeeld extra opties toevoegen om poorten te mappen of omgevingsvariabelen in te stellen.
 
 ```
 docker run <image>
@@ -66,26 +66,26 @@ docker run <image>
 
 * ### Docker build
 
-Met deze commando kan je Docker images bouwen vanuit een Dockerfile adhv een context. Deze context is een directory van bestanden.
+Met deze commando kan je Docker images bouwen vanuit een Dockerfile adhv een context. Deze context is een directory van bestanden. Je kan een tag toevoegen om de image ook een naam te geven.
 ```
-docker build <image>
+docker build <image-naam>
 ```
 
 ***
 
 * ### Docker ps
 
-Met dit commando kan je alle containers die op dat moment actief zijn weergeven in een lijst.
+Met dit commando kan je alle containers die op dat moment actief zijn weergeven in een lijst. Door extra opties toe te voegen aan het commando kan je ook alle containers weergeven, inclusief de conatiners die gestopt zijn.
 
 ```
-docker ps
+docker ps of docker ps -a (voor alle conatiners weer te geven)
 ```
 
 ***
 
 * ### Docker images
 
-Dit commando geeft een lijst van de beschikbare Docker-images op het huidige Docker-systeem.
+Dit commando geeft een lijst van de beschikbare Docker-images op het huidige Docker-systeem. Je ziet dan de repository naam, tag, image ID, de aanmaakdatum en de grootte van elke image.
 
 ```
 docker images
@@ -95,7 +95,7 @@ docker images
 
 * ### Docker stop
 
-Met Docker stop kan je een actieve container stopzetten. Hiervoor moet je de container die je wil stopzetten specifiëren.
+Met Docker stop kan je een actieve container stopzetten. Hiervoor moet je de container die je wil stopzetten specifiëren aan de hand van de container ID of naam.
 
 ```
 docker stop <container>
@@ -105,11 +105,12 @@ docker stop <container>
 
 * ### Docker rm
 
-Docker rm (rm staat voor remove) verwijdert een container naar keuze. Hiervoor moet je eerst de container stopzetten met de 'docker stop' commando.
+Docker rm (rm staat voor remove) verwijdert een container naar keuze. Hiervoor moet je eerst de container stopzetten met de 'docker stop' commando. Je kunt meerdere containers in één keer verwijderen door meerdere container ID's of namen op te geven.
 
 ```
 docker rm <container>
 ```
+
 ## Dockerfile
 Een Dockerfile is een tekstbestand dat commando's/instructies bevat die gebruikt worden om een Docker-image te kunnen bouwen. Het bevat eigenlijk stap voor stap de instructies van hoe de Docker-image moet worden opgebouwd. Verder vind je hier ook de basisimage, de vereiste software, configuraties en de eventuele benodigde bestanden die nodig zijn. Met het gebruik van een Dockerfile kan je je applicatieomgeving zelf definiëren en builds creëren waardoor je je software makkelijk in verschillende omgevingen kan implementeren.
 
