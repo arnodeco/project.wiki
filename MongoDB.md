@@ -75,23 +75,31 @@ Nu dat we ons **'docker-compose.yml'** bestand hebben aangemaakt en geopend, gaa
 
 
 ```yaml
-version: '3.8'
+# Use root/example as user/password credentials
+version: '3.1'
 
 services:
-  mongodb:
-    image: mongo:latest
-    container_name: my_mongo
-    ports:
-      - "27017:27017"
+
+  mongo:
+    image: mongo
+    restart: always
     environment:
       MONGO_INITDB_ROOT_USERNAME: root
       MONGO_INITDB_ROOT_PASSWORD: example
-    volumes:
-      - mongo-data:/data/db
 
-volumes:
-  mongo-data:
+  mongo-express:
+    image: mongo-express
+    restart: always
+    ports:
+      - 8081:8081
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: root
+      ME_CONFIG_MONGODB_ADMINPASSWORD: example
+      ME_CONFIG_MONGODB_URL: mongodb://root:example@mongo:27017/
+      ME_CONFIG_BASICAUTH: false
 ```
+
+[Bron van de code](https://hub.docker.com/_/mongo)
 
 <br>
 
